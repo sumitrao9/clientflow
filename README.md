@@ -103,3 +103,11 @@ Ready to deploy on **Render** or **Railway** with included `Dockerfile`, `render
 ## License
 
 MIT License - see [LICENSE](LICENSE) for details.
+
+## Support / Hosted / Hire
+- **Hosted/Pro**: need a managed 24/7 endpoint, API keys, quotas, or integration help? Open an issue: https://github.com/sumitrao9/clientflow/issues
+- **Sponsor**: GitHub Sponsors (FUNDING.yml) supports maintenance.
+- **Hire/Consulting**: custom features, deployment, or automation workflows (authorized use only).
+
+*Built by [Sumit Yadav](https://github.com/sumitrao9). Authorized/ethical use only.*
+
