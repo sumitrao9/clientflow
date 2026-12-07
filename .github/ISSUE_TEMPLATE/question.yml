@@ -1,0 +1,22 @@
+---
+name: Question / Support
+about: Ask a question or get help
+title: "[QUESTION] "
+labels: question
+assignees: sumitrao9
+---
+
+## Question
+A clear and concise description of your question.
+
+## Context
+What are you trying to achieve? What have you tried so far?
+
+## Environment
+- OS: [e.g., macOS 14.0, Ubuntu 22.04, Windows 11]
+- Python Version: [e.g., 3.11.5] (if applicable)
+- Node Version: [e.g., 20.10.0] (if applicable)
+- Repository: [e.g., hound, zlibrary-mcp, clientflow, etc.]
+
+## Additional Information
+Any other information, configuration, or logs that might help.
