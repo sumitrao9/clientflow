@@ -111,3 +111,17 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 *Built by [Sumit Yadav](https://github.com/sumitrao9). Authorized/ethical use only.*
 
+
+## Recruiter Quick-Check
+
+### Try it live (Docker)
+```bash
+docker compose up --build
+# API: http://localhost:8000   Admin: http://localhost:8000/admin
+```
+
+### How to contribute
+See [CONTRIBUTING.md](./CONTRIBUTING.md). Issues labeled `good first issue` + `help wanted` are starter-friendly — comment before starting.
+
+### Stay live
+Designed to run via `docker compose` and stay up for review. CI runs on every push.
